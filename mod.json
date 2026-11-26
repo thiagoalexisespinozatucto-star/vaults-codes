@@ -1,0 +1,9 @@
+{
+	"geode": "4.6.0",
+	"gd": "*",
+	"id": "jeanpol.vault-codes",
+	"name": "Vault Codes",
+	"version": "v1.0.0",
+	"developer": "jean_pol2022",
+	"description": "Botón en el vault con la lista de códigos, Used/Get y canje automático."
+}
